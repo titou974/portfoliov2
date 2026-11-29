@@ -94,6 +94,14 @@ export default function RootLayout({
                   Développeur application mobile
                 </a>
               </li>
+              <li className="my-1">
+                <a
+                  href="https://titouanhirsch.com/blog"
+                  className="text-inherit"
+                >
+                  Blog
+                </a>
+              </li>
             </ul>
           </div>
         </nav>
